@@ -1,0 +1,6 @@
+arxiv
+google-genai
+python-dotenv
+reportlab
+requests
+streamlit

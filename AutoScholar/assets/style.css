@@ -1,0 +1,213 @@
+.stApp {
+    background: #ffffff;
+    color: #162033;
+}
+
+.block-container {
+    max-width: 1180px;
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+}
+
+.autoscholar-navbar {
+    background: #0b1f3a;
+    border-radius: 14px;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    gap: 1.5rem;
+    align-items: center;
+    padding: 1.15rem 1.4rem;
+    margin-bottom: 2.1rem;
+    box-shadow: 0 16px 34px rgba(11, 31, 58, 0.16);
+}
+
+.brand-title {
+    font-size: 1.45rem;
+    font-weight: 800;
+    letter-spacing: 0;
+    line-height: 1.1;
+}
+
+.brand-subtitle {
+    color: #c9d6e8;
+    font-size: 0.9rem;
+    margin-top: 0.25rem;
+}
+
+.nav-links {
+    color: #dbe8f7;
+    font-size: 0.88rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.hero {
+    text-align: center;
+    margin: 0 auto 1.4rem;
+    padding: 1.2rem 1rem 0.4rem;
+}
+
+.hero h1 {
+    color: #0b1f3a;
+    font-size: 2.6rem;
+    line-height: 1.15;
+    margin: 0;
+    font-weight: 850;
+    letter-spacing: 0;
+}
+
+.hero p {
+    color: #536178;
+    font-size: 1.08rem;
+    margin: 0.8rem auto 0;
+    max-width: 680px;
+}
+
+.search-card,
+.paper-card,
+.review-card,
+.export-card {
+    background: #f7f9fc;
+    border: 1px solid #e1e7f0;
+    border-radius: 12px;
+    padding: 1.1rem 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.search-card {
+    box-shadow: 0 12px 28px rgba(20, 44, 77, 0.08);
+    margin-bottom: 1.5rem;
+}
+
+.section-kicker {
+    color: #2a65b8;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+}
+
+.section-title {
+    color: #0b1f3a;
+    font-size: 1.15rem;
+    font-weight: 800;
+    margin-bottom: 0.25rem;
+}
+
+.section-copy {
+    color: #5d6b7f;
+    font-size: 0.94rem;
+    margin-bottom: 0.7rem;
+}
+
+.paper-card {
+    background: #ffffff;
+}
+
+.paper-title {
+    color: #0b1f3a;
+    font-size: 1.12rem;
+    font-weight: 800;
+    line-height: 1.35;
+    margin-bottom: 0.5rem;
+}
+
+.paper-authors {
+    color: #4c5a6d;
+    font-size: 0.94rem;
+    margin-bottom: 0.7rem;
+}
+
+.badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.8rem;
+}
+
+.badge {
+    background: #eaf2ff;
+    border: 1px solid #cfe0f8;
+    border-radius: 999px;
+    color: #174a8b;
+    display: inline-flex;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 0.22rem 0.62rem;
+}
+
+.open-paper-link {
+    background: #1769d2;
+    border-radius: 8px;
+    color: #ffffff !important;
+    display: inline-block;
+    font-size: 0.88rem;
+    font-weight: 800;
+    margin-top: 0.65rem;
+    padding: 0.48rem 0.78rem;
+    text-decoration: none !important;
+}
+
+.empty-url {
+    color: #6a7688;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-top: 0.65rem;
+}
+
+.review-card {
+    background: #ffffff;
+    line-height: 1.65;
+}
+
+.export-card {
+    background: #ffffff;
+}
+
+.stButton > button,
+.stDownloadButton > button {
+    background: #1769d2;
+    border: 1px solid #1769d2;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: 800;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #0f56af;
+    border-color: #0f56af;
+    color: #ffffff;
+}
+
+.stTextInput > div > div > input {
+    border-radius: 8px;
+}
+
+[data-testid="stSidebar"] {
+    background: #f4f7fb;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #0b1f3a;
+}
+
+@media (max-width: 760px) {
+    .autoscholar-navbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .nav-links {
+        white-space: normal;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
